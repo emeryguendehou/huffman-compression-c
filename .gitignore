@@ -1,0 +1,17 @@
+# Binaires et objets compiles
+*.o
+*.obj
+*.exe
+huffman
+PROJET
+
+# Fichiers generes a l'execution
+*.bin
+*_decompresse
+
+# Artefacts systeme / editeurs
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/

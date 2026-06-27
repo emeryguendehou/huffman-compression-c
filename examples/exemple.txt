@@ -1,0 +1,3 @@
+le compresseur de huffman remplace chaque caractere par un code binaire de longueur variable.
+les caracteres les plus frequents recoivent les codes les plus courts.
+ce fichier d'exemple sert a tester la compression puis la decompression.
